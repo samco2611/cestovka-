@@ -1,9 +1,6 @@
-
-
 /* ==================== CSS PREMENNÉ ==================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
 
 :root {
   /* Farby */
@@ -15,63 +12,164 @@
   --pozadie-biela: #ffffff;
   --pozadie-svetla: #f9fafb;
 
-  --font-nadpisy: "Montserrat", sans-serif;
-  --font-body:"Open Sans",sans-serif;
+  --font-nadpisy: "Montserrat" , sans-serif;
+  --font-body: "Open sans" , sans-serif;
 
-  --medzera-s:1rem;
-  --medzera-m:1.5rem;
-  --medzera-l:2rem;
-  --medzera-x:3rem;
-  }
+  --medzera-s: 1rem;
+  --medzera-m: 1,5rem;
+  --medzera-l: 2rem;
+  --medzera-xl: 3rem;
 
-  body{
+
+}
+body{
     font-family: var(--font-body);
     font-size: 1rem;
-    background-color: white;
+    background-color: #ffffff;
     color: var(--text-tmavy);
-  }
-
-  ul{
-    list-style: none;
-    padding: 0;
     margin: 0;
-  }
+}
 
-  a{
+ul {
+ list-style: none;
+ padding: 0;
+ margin: 0;
+
+}
+
+a{
     text-decoration: none;
     color: inherit;
-  }
+}
 
-  h1,h2,h3{
+h1, h2, h3{
     font-family: var(--font-nadpisy);
     margin: 0;
-    
-  }
+}
 
-  /* ==================== Hlavicka ==================== */
-
-  .hlavicka{
-    background-color:var(--primarna);
+.hlavicka{
+    background-color: #2563eb;
     color: var(--pozadie-svetla);
     display: flex;
-    flex-direction:column;
+    flex-direction: column;
     align-items: center;
     gap: 1rem;
-  }
+    padding: var(--medzera-s) 0;
+}
+/* ==================== Navigacia==================== */
 
-  /* ==================== Navigácia ==================== */
-  .navigácia_zoznam{
-     display: flex;
-    flex-direction:column;
+.navigacia__zoznam{
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 1rem;
-  }
+    gap: var(--medzera-l);
+    
+}
 
-  .navigácia_odkaz:hover{
+.navigacia__odkaz:hover{
+   background-color: #1e40af;
+   padding: 1rem;
+   border-radius: 4px;
+   transition: var(--primarna-tmava);
+}
+
+.navigacia__odkaz{
+    font-weight: 600;
+}
+
+.navigacia{
+    gap: var(--medzera-m);
+}
+
+/* ==================== Hero==================== */
+
+.hero{
+    background: linear-gradient(135deg, var(--primarna),
+     var(--primarna-tmava))
+      ;
+      font-family: var(--font-nadpisy);
+      color: #ffffff;
+      text-align: center;
+      gap: var(--medzera-m);
+      padding: 10px;
+      
+}
+
+.hero__odstavec{
+    font-family: var(--font-body);
+    font-weight: 600;
+    margin-bottom: var(--medzera-l);
+}
+
+.hero__odkaz{
+    background-color: #f97316;
+    padding: .25rem ;
+    font-family: var(--font-body);
+    font-weight: 600;
+    background-size: 45;                                           
+    gap: var(--medzera-s);
+    border-radius: 5px;
+    
+}
+
+.hero__odkaz:hover{
+    background-color: #a05620;
+    
+}
+
+.vyhody{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--medzera-s);
+}
+
+.vyhoda{
+    background-color: var(--pozadie-biela);
+    padding: var(--medzera-m);
+    box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+
+}
+
+.vyhoda:hover{
+    transform: translateY(-4px);
+}
+
+.dovody__nadpis{
+    text-align: center;
+    padding-bottom: var(--medzera-);
+}
+
+.vyhoda__nazov{
+    color: var(--primarna);
+}
+
+
+.vyhoda__text{
+    color:var(--text-stredny);
+}
+
+.dovody{
+    background-color: var(--pozadie-svetla);
+    padding: var(--medzera-xl) 0;
+
+}
+
+.kontajner{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--medzera-s);
+}
+
+.destinacia__cena{
     color: #f97316;
-  }
-  
+}
 
-  
+.tlacidlo{
+    color: #f97316;
+}
 
 
+
+
+   
